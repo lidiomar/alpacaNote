@@ -7,7 +7,7 @@ trigger:
 - main
 
 pool:
-  vmImage: 'macos-13'
+  vmImage: 'macos-15'
 
 steps:
 - task: Xcode@5
