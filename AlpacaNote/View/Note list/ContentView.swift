@@ -89,3 +89,7 @@ struct ContentView_Previews: PreviewProvider {
         ContentView(notesListContentViewModel: NotesListContentViewModelPreview()).environmentObject(Assembler())
     }
 }
+
+sbruct Fail {
+    var fail: String
+}
